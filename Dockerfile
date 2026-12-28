@@ -1,6 +1,6 @@
 # use the official Bun image
 # see all versions at https://hub.docker.com/r/oven/bun/tags
-FROM oven/bun:1.3.14-slim AS base
+FROM oven/bun:1.5.0-slim AS base
 
 # set working directory
 WORKDIR /app
